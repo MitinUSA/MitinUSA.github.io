@@ -1,0 +1,1 @@
+import{a as e}from"./engine.D-_eYNAZ.js";import{t}from"./sway.9imqxpd4.js";import"./inquiry-ui.feiNcgef.js";e(()=>{let e=document.querySelector(`[data-prize-wall]`);return e?t(e):void 0});

@@ -1,0 +1,6 @@
+import{n as e}from"./site.DlFJJkt1.js";var t=`(Message shortened to fit in an email link. Paste the rest of it here.)`;function n(n,r){let i=[n.firstName,n.lastName].map(e=>e.trim()).filter(Boolean).join(` `),a=n.subject.trim()||(i?`Message from ${i}`:`Message from the MITIN website`),o=[r.length?`Series: ${r.join(`, `)}`:``,[i,n.email.trim()].filter(Boolean).join(`
+`)].filter(Boolean).join(`
+
+`),s=t=>`mailto:${e.email}?subject=${encodeURIComponent(a)}&body=${encodeURIComponent([t,o].filter(Boolean).join(`
+
+`))}`,c=n.message.trim(),l=s(c);if(l.length<=1900)return{href:l,truncated:!1};let u=Array.from(c),d=0,f=u.length;for(;d<f;){let e=Math.ceil((d+f)/2);s(`${u.slice(0,e).join(``).trimEnd()}\n${t}`).length<=1900?d=e:f=e-1}return{href:s(`${u.slice(0,d).join(``).trimEnd()}\n${t}`),truncated:!0}}var r=`mitin:inquiry`,i=[];function a(){try{let e=localStorage.getItem(r);if(e===null)return[...i];let t=JSON.parse(e);return Array.isArray(t)?t.filter(e=>typeof e==`string`):[]}catch{return[...i]}}function o(e){i=[...e];try{localStorage.setItem(r,JSON.stringify(e))}catch{}}function s(){return a()}function c(e){let t=a(),n=t.indexOf(e);return n>=0?t.splice(n,1):t.push(e),o(t),n<0}export{s as n,c as r,n as t};

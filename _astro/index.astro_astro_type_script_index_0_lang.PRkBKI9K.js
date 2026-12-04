@@ -1,0 +1,1 @@
+import{a as e}from"./engine.D-_eYNAZ.js";import{t}from"./lift.DyJsvT9u.js";import{t as n}from"./sway.9imqxpd4.js";import"./inquiry-ui.feiNcgef.js";e(()=>{let e=[...document.querySelectorAll(`[data-prize-wall]`)].map(e=>n(e)),r=document.querySelector(`[data-more-high-up]`);return r&&e.push(t(r)),()=>e.forEach(e=>e())});

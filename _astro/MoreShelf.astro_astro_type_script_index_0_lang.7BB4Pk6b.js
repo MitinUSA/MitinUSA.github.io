@@ -1,0 +1,1 @@
+import{a as e}from"./engine.D-_eYNAZ.js";import{t}from"./bob.CuO687hg.js";e(()=>{let e=document.querySelector(`[data-shelf]`);return e?t(e):void 0});

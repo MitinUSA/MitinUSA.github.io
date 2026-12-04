@@ -1,0 +1,1 @@
+function e(e,t=`/`){return`${t.endsWith(`/`)?t.slice(0,-1):t}${e.startsWith(`/`)?e:`/${e}`}`}function t(e,t=`/`){let n=t.endsWith(`/`)?t.slice(0,-1):t,r=n&&e.startsWith(n)?e.slice(n.length):e;return r.startsWith(`/`)?r:`/${r}`}export{e as n,t};

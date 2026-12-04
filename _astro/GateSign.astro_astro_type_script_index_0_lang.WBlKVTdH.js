@@ -1,0 +1,1 @@
+import{a as e}from"./engine.D-_eYNAZ.js";import{t}from"./signs.DsQLSCPU.js";e(({intro:e})=>{let n=document.querySelector(`[data-gate]`);return n?t(n,e):void 0});

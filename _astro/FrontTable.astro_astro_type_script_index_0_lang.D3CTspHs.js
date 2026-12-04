@@ -1,0 +1,1 @@
+import{a as e}from"./engine.D-_eYNAZ.js";import{n as t,t as n}from"./bob.CuO687hg.js";e(({intro:e})=>{let r=document.querySelector(`[data-front-table]`);if(!r)return;let i=n(r);return e.call(()=>t(r),void 0,.35),i});
